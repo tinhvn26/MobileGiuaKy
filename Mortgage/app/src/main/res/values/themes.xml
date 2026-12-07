@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Mortgage" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Chỉnh cỡ chữ mặc định to lên cho toàn bộ ứng dụng -->
+        <item name="android:textSize">24sp</item>
+    </style>
+
+    <style name="Theme.Mortgage" parent="Base.Theme.Mortgage" />
+
+    <!-- (Tùy chọn) Tạo thêm TextStyle riêng nếu muốn gọi style="@style/TextStyle" ở các file XML -->
+    <style name="TextStyle" parent="@android:style/TextAppearance">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:padding">10dp</item>
+    </style>
+</resources>
